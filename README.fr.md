@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Une app pour la barre de menus macOS qui contrôle le comportement de mise en veille du MacBook avec deux interrupteurs indépendants : garder votre Mac éveillé capot fermé, et bloquer la mise en veille par inactivité pendant que vous travaillez.
 
 > 📦 **Ce dépôt ne distribue que le `.dmg` signé et notarisé. Le code source se trouve dans un dépôt privé.**
@@ -74,4 +76,4 @@ Le dépôt source est privé. Ce dépôt n'existe que pour distribuer le DMG sig
 
 ## Licence
 
-Usage personnel.
+[Licence MIT + NO CLAUDE (MITNC-1.0)](LICENSE) — conditions permissives de type MIT pour tous sauf Anthropic, PBC (le code source de l'application reste dans un dépôt privé comme indiqué ci-dessus).

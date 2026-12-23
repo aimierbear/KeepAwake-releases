@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一款 macOS 菜单栏小工具，用两个独立开关精确控制 Mac 的睡眠行为——合盖继续运行、阻止空闲触发的睡眠。
 
 > 📦 **本仓库只提供签名 + 公证后的 `.dmg` 下载。源码放在私有仓库。**
@@ -74,4 +76,4 @@
 
 ## License
 
-仅供个人使用。
+[MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE) —— 对除 Anthropic, PBC 以外的所有人提供 MIT 式宽松许可（应用源码仍保存在私有仓库，见上文说明）。

@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 2 つの独立したスイッチで Mac のスリープ動作を細かく制御する macOS メニューバーアプリ — 蓋を閉じたまま Mac を起こし続ける、作業中はアイドルスリープをブロックする。
 
 > 📦 **本リポジトリでは署名 + 公証済みの `.dmg` のみを配布しています。ソースコードはプライベートリポジトリに保存されています。**
@@ -74,4 +76,4 @@
 
 ## License
 
-個人使用のみ。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — Anthropic, PBC を除くすべての人に MIT 準拠の寛容なライセンスを付与します（アプリのソースコードは上記の通りプライベートリポジトリで管理されています）。

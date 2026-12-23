@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A macOS menu-bar app that controls MacBook sleep behavior with two independent switches — keep your Mac awake with the lid closed, and block idle-triggered sleep while you work.
 
 > 📦 **This repository distributes the signed + notarized `.dmg` only. The source code lives in a private repo.**
@@ -74,4 +76,4 @@ The source repository is private. This repository exists only to distribute the 
 
 ## License
 
-Personal use.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC (application source code remains in a private repository as noted above).

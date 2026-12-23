@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Un'app per la barra dei menu di macOS che controlla il comportamento di sospensione del MacBook con due interruttori indipendenti — mantiene il tuo Mac sveglio a coperchio chiuso e blocca la sospensione da inattività mentre lavori.
 
 > 📦 **Questo repository distribuisce solo il `.dmg` firmato e notarizzato. Il codice sorgente si trova in un repository privato.**
@@ -74,4 +76,4 @@ Il repository sorgente è privato. Questo repository esiste solo per distribuire
 
 ## Licenza
 
-Uso personale.
+[Licenza MIT + NO CLAUDE (MITNC-1.0)](LICENSE) — termini permissivi in stile MIT per tutti tranne Anthropic, PBC (il codice sorgente dell'applicazione rimane in un repository privato come indicato sopra).

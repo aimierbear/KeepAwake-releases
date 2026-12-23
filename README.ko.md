@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 두 개의 독립 스위치로 Mac의 절전 동작을 세밀하게 제어하는 macOS 메뉴 막대 앱 — 덮개를 닫은 상태에서도 Mac을 깨어 있게 유지하고, 작업 중 유휴 절전을 차단합니다.
 
 > 📦 **본 저장소는 서명 + 공증된 `.dmg` 파일만 배포합니다. 소스 코드는 비공개 저장소에 있습니다.**
@@ -74,4 +76,4 @@
 
 ## License
 
-개인 용도로만 사용 가능.
+[MIT + NO CLAUDE 라이선스 (MITNC-1.0)](LICENSE) — Anthropic, PBC를 제외한 모든 사용자에게 MIT 방식의 관대한 조건을 부여합니다(앱 소스 코드는 위 안내대로 비공개 저장소에 유지됩니다).

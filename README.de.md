@@ -2,6 +2,8 @@
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md)**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Eine macOS-Menüleisten-App, die das Ruhezustandsverhalten des MacBook mit zwei unabhängigen Schaltern steuert – hält deinen Mac bei geschlossenem Deckel wach und blockiert den durch Inaktivität ausgelösten Ruhezustand während der Arbeit.
 
 > 📦 **Dieses Repository verteilt nur die signierte und notarisierte `.dmg`-Datei. Der Quellcode liegt in einem privaten Repository.**
@@ -74,4 +76,4 @@ Das Quell-Repository ist privat. Dieses Repository existiert nur zur Verteilung 
 
 ## Lizenz
 
-Privatnutzung.
+[MIT + NO CLAUDE-Lizenz (MITNC-1.0)](LICENSE) — freizügige MIT-ähnliche Bedingungen für alle außer Anthropic, PBC (der Quellcode der Anwendung verbleibt wie oben angegeben in einem privaten Repository).
